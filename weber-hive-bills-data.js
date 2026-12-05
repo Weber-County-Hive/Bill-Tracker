@@ -1355,7 +1355,7 @@ const BILLS = [
     status: "law",
     voteLine: "House 70-0-5 · Senate 28-0-1 · Signed Mar 16, 2021",
     link: "weber-hive-2021-hb115.html",
-    lastUpdated: "Nov 19, 2026"
+    lastUpdated: "Dec 2, 2026"
 },
 {
     caseNumber: "CASE 2021-136-PET",
