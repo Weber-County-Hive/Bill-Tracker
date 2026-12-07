@@ -1764,5 +1764,31 @@ const BILLS = [
     voteLine: "House 71–0–4 · Senate 27–0–2 · Signed Mar 23, 2026",
     link: "weber-hive-records-laws-2022-2026.html#hb307",
     lastUpdated: "Nov 17, 2026"
+  },
+  {
+    caseNumber: "CASE 2024-057-FED",
+    grade: "C",
+    bill: "S.B. 57 (2024)",
+    year: "2024",
+    title: "When the Legislature can tell officers not to enforce a federal rule",
+    summary: "S.B. 57 created the Utah Constitutional Sovereignty Act: the Legislature, by concurrent resolution, may bar state and local officers from enforcing a federal directive it finds violates state sovereignty, after consulting the attorney general and notifying tribal governments. A resolution need not state what federal money is at stake. First used on Title IX in June 2024 (H.C.R. 301); S.B. 265 (2025) switched the format to legislation.",
+    tags: ["state sovereignty", "federalism", "federal directives", "Tenth Amendment", "Title IX", "Scott Sandall", "Ken Ivory"],
+    status: "law",
+    voteLine: "Senate 22–7–0 · House 58–15–2 · Conference: House 57–14–4, Senate 24–5–0 · Signed Jan 31, 2024",
+    link: "weber-hive-2024-sb57.html",
+    lastUpdated: "Dec 6, 2026"
+  },
+  {
+    caseNumber: "CASE 2024-379-FED",
+    grade: "C-",
+    bill: "H.B. 379 (2024)",
+    year: "2024",
+    title: "Who picks the Federalism Commission's extra seats",
+    summary: "H.B. 379 let the Legislative Management Committee add nonvoting members to the Federalism Commission, only from a list the two cochairs recommend, and let the commission help interim committees with bill files. The introduced version's two added voting seats and its power to open its own bill files were cut in the Senate. No posting requirement for the list or appointees.",
+    tags: ["Federalism Commission", "federalism", "nonvoting members", "interim committees", "Keven Stratton", "Ronald Winterton"],
+    status: "law",
+    voteLine: "House 55–16–4 · Senate 18–5–6 · House concurs 55–13–7 · Signed Mar 19, 2024",
+    link: "weber-hive-2024-hb379.html",
+    lastUpdated: "Dec 6, 2026"
   }
 ];
