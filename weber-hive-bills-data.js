@@ -280,7 +280,7 @@ const BILLS = [
     bill: "S.B. 188 (2025) + H.B. 332 (2026)",
     year: "2026",
     title: "The Fix That Was Left to Die — Lease Revenue Bond Amendments",
-    summary: "A 2024 law capped how much school debt a district could take on without a vote. A 2025 bill quietly exempted one district — the one that caused the cap. The 2026 fix had no recorded opposition anywhere and died anyway, at 11:59 p.m., without a floor vote.",
+    summary: "A 2024 law capped how much school debt a district could take on without a vote. A 2025 law exempted some bonds in dividing school districts, and Alpine School District used it. A 2026 bill to put voters first was held in committee, 12–0–0, and its enacting clause was struck at 11:59 p.m. on March 6 without a floor vote.",
     tags: ["School Finance", "Bond Elections", "Process Concern", "Repeat Attempt"],
     status: "failed",
     voteLine: "S.B. 188: passed unanimously at every stage, signed Mar 17, 2025 — H.B. 332: Committee 12–0–0 · Held same meeting · Enacting clause struck 11:59 PM Mar 6, 2026",
