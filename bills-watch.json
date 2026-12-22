@@ -1,0 +1,2604 @@
+{
+ "updated": "2026-12-22T00:12:21.180Z",
+ "session": "2027GS",
+ "counts": {
+  "numbered": 1353,
+  "files": 1569
+ },
+ "errors": [],
+ "bills": [
+  {
+   "title": "Water Rights Restricted Account Amendments",
+   "sponsor": "Albrecht, Carl R.",
+   "topic": "Water, energy & utilities",
+   "number": "HB0028",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0028.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Albrecht, Carl R.",
+   "actions": [
+    {
+     "date": "2026-11-17 15:56:50.698",
+     "action": "LFA/ fiscal note sent to sponsor for HB0028",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:41:06.880",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:41:06.883",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:41:12.914",
+     "action": "LFA/ fiscal note publicly available for HB0028",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:26:20.849",
+     "action": "LFA/ fiscal note publicly available for HB0028",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Water Quality Testing in Schools and Child Care Centers",
+   "sponsor": "Arthur, John",
+   "topic": "Water, energy & utilities",
+   "number": "HB0117",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/14/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0117.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Arthur, John",
+   "actions": [
+    {
+     "date": "2026-12-14 13:37:42.487",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 13:37:42.487",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 13:37:48.070",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0117",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 13:37:48.070",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0117",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Security Camera Amendments",
+   "sponsor": "Fiefia, Doug",
+   "topic": "Records, transparency & surveillance",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Military Installation Development Authority Amendments",
+   "sponsor": "Brammer, Brady",
+   "topic": "MIDA / economic development / data centers",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Prayer in Government Meetings",
+   "sponsor": "Brammer, Brady",
+   "topic": "Local government",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Statewide Water Storage",
+   "sponsor": "Brooks, Walt",
+   "topic": "Water, energy & utilities",
+   "number": "HB0138",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/17/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0138.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Brooks, Walt",
+   "actions": [
+    {
+     "date": "2026-12-17 14:16:28.997",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-17 14:16:28.997",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-17 14:16:32.083",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0138",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-17 14:16:32.083",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0138",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Data Center Water and Energy Use",
+   "sponsor": "Buss, Emily",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Water Infrastructure Funding Amendments",
+   "sponsor": "Buss, Emily",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Colorado River Authority Membership Amendments",
+   "sponsor": "Chew, Scott H.",
+   "topic": "Water, energy & utilities",
+   "number": "HB0027",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0027.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Chew, Scott H.",
+   "actions": [
+    {
+     "date": "2026-11-17 16:57:12.508",
+     "action": "LFA/ fiscal note sent to sponsor for HB0027",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:33:19.557",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:33:19.560",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:33:21.383",
+     "action": "LFA/ fiscal note publicly available for HB0027",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:27:05.618",
+     "action": "LFA/ fiscal note publicly available for HB0027",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Division of Wildlife Resources Land Use Amendments",
+   "sponsor": "Chew, Scott H.",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data Center Siting and Incentive Amendments",
+   "sponsor": "Cutler, Paul A.",
+   "topic": "MIDA / economic development / data centers",
+   "number": "",
+   "status": "Not on the Legislature's list",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Election Modifications",
+   "sponsor": "Dunnigan, James A.",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Land Use Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Land Use Modifications",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Local Option Sales Tax Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Local Reserves Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Moderate Income Housing Plan Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Property Tax Relief Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Public Infrastructure District Transparency Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "Bill Abandoned per Sponsor",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Energy Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Government Records Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Records, transparency & surveillance",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "Cutler, Paul A.",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Homeowners Association Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Housing Incentive Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Land use, housing & development",
+   "number": "SB0040",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/8/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0040.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Harper, Wayne A.",
+   "actions": [
+    {
+     "date": "2026-12-08 10:54:48.043",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-08 10:54:48.043",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-08 10:54:51.650",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0040",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-08 10:54:51.650",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0040",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Multicounty Appraisal Trust Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Property Tax Payment Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Road Jurisdiction Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Local government",
+   "number": "SB0028",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "Rep. Hunsaker, Jake",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0028.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Harper, Wayne A.",
+   "actions": [
+    {
+     "date": "2026-12-04 16:02:27.143",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 16:02:27.147",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 16:02:32.970",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0028",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 16:02:32.970",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0028",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Special District Property Tax Levy Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "Bill Abandoned per Sponsor",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Truth in Taxation Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Condominium Association Amendments",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Public Lands Amendments",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "Not on the Legislature's list",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Water Conservation Modifications",
+   "sponsor": "Strong, Mark A.",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Energy Procurement Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities",
+   "number": "HB0013",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/3/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0013.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Jack, Colin W.",
+   "actions": [
+    {
+     "date": "2026-12-03 12:26:06.097",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 12:26:06.097",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 12:26:10.667",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0013",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 12:26:10.667",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0013",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Portable Solar Device Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities",
+   "number": "HB0029",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0029.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Jack, Colin W.",
+   "actions": [
+    {
+     "date": "2026-11-17 17:00:02.698",
+     "action": "LFA/ fiscal note sent to sponsor for HB0029",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:52:47.623",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:52:47.627",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 12:52:53.053",
+     "action": "LFA/ fiscal note publicly available for HB0029",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:28:29.541",
+     "action": "LFA/ fiscal note publicly available for HB0029",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Wastewater Treatment Security Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities",
+   "number": "HB0016",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/3/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0016.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Jack, Colin W.",
+   "actions": [
+    {
+     "date": "2026-10-20 16:18:17.511",
+     "action": "LFA/ fiscal note sent to sponsor for HB0016",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 13:57:17.733",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 13:57:17.737",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 13:57:21.770",
+     "action": "LFA/ fiscal note publicly available for HB0016",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:10:02.684",
+     "action": "LFA/ fiscal note publicly available for HB0016",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Power Bill Amendments",
+   "sponsor": "Matthews, Ashlee",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Economic Mobility Initiative",
+   "sponsor": "McKell, Michael K.",
+   "topic": "MIDA / economic development / data centers",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Uniform Unlawful Restrictions in Land Records",
+   "sponsor": "McKell, Michael K.",
+   "topic": "Land use, housing & development",
+   "number": "SB0077",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/15/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0077.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Hollist, Stephanie",
+   "actions": [
+    {
+     "date": "2026-12-15 11:47:40.583",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-15 11:47:40.587",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-15 11:47:41.507",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0077",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-15 11:47:41.507",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0077",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Nuclear Energy Consortium Sunset Repeal",
+   "sponsor": "Owens, Derrin R.",
+   "topic": "Water, energy & utilities",
+   "number": "SB0011",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "Rep. Jack, Colin W.",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/3/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0011.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Owens, Derrin R.",
+   "actions": [
+    {
+     "date": "2026-12-03 11:21:04.130",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 11:21:04.917",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0011",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 11:21:04.917",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0011",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-09 12:19:46.852",
+     "action": "LFA/ fiscal note sent to sponsor for SB0011",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-09 12:19:47.788",
+     "action": "LFA/ fiscal note publicly available for SB0011",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Transfer of Water Interests",
+   "sponsor": "Owens, Doug",
+   "topic": "Water, energy & utilities",
+   "number": "HB0025",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0025.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Owens, Doug",
+   "actions": [
+    {
+     "date": "2026-11-05 15:55:56.497",
+     "action": "LFA/ fiscal note sent to sponsor for HB0025",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 11:31:06.897",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 11:31:06.897",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 11:31:09.836",
+     "action": "LFA/ fiscal note publicly available for HB0025",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:26:42.263",
+     "action": "LFA/ fiscal note publicly available for HB0025",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Banning Foreign Funding in Ballot Propositions and Elections",
+   "sponsor": "Pierucci, Candice B.",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Municipal Service District Amendments",
+   "sponsor": "Plumb, Jen",
+   "topic": "Local government",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Surveillance Camera Amendments",
+   "sponsor": "Riebe, Kathleen A.",
+   "topic": "Records, transparency & surveillance",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Tax Increment Amendments",
+   "sponsor": "Riebe, Kathleen A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Residential Construction Claim Amendments",
+   "sponsor": "Sandall, Scott D.",
+   "topic": "Land use, housing & development",
+   "number": "SB0073",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/14/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0073.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Sandall, Scott D.",
+   "actions": [
+    {
+     "date": "2026-12-14 14:56:06.847",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 14:56:06.850",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 14:56:09.750",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0073",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-14 14:56:09.750",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0073",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Proposal to Amend Utah Constitution - Secretary of State",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives",
+   "number": "HJR005",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/11/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HJR005.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shepherd, Lisa",
+   "actions": [
+    {
+     "date": "2026-12-11 11:17:48.217",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-11 11:17:48.230",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-11 11:17:49.137",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HJR005",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-11 11:17:49.137",
+     "action": "LFA/ bill sent to agencies for fiscal input for HJR005",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Secretary of State Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives",
+   "number": "HB0087",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/10/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0087.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shepherd, Lisa",
+   "actions": [
+    {
+     "date": "2026-12-10 15:55:05.393",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-10 15:55:05.397",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-10 15:55:07.830",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0087",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-10 15:55:07.830",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0087",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Groundwater Management Amendments",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "Bill Abandoned per Sponsor",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Land Conservation Board Amendments",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Land use, housing & development",
+   "number": "HB0022",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/3/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0022.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shipp, Rex P.",
+   "actions": [
+    {
+     "date": "2026-11-17 16:56:28.943",
+     "action": "LFA/ fiscal note sent to sponsor for HB0022",
+     "owner": "Version Sponsor",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 16:45:51.800",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 16:45:51.803",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-03 16:45:53.660",
+     "action": "LFA/ fiscal note publicly available for HB0022",
+     "owner": "Released",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:24:58.131",
+     "action": "LFA/ fiscal note publicly available for HB0022",
+     "owner": "Released",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Military Installation Development Authority Limitations",
+   "sponsor": "Snider, Casey",
+   "topic": "MIDA / economic development / data centers",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Solar Tax Amendments",
+   "sponsor": "Snider, Casey",
+   "topic": "Water, energy & utilities",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Amendments to Procedure to Fill A Legislative Vacancy",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Candidate Nomination Procedures Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Initiative and Referenda Signature Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Primary Election Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Public Meetings Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Local government",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Special Service District Removal",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Local government",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Write-in Voting Amendments",
+   "sponsor": "Strong, Mark A.",
+   "topic": "Elections & initiatives",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "County Formation Amendments",
+   "sponsor": "Teuscher, Jordan D.",
+   "topic": "Local government",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Short Term Rental Amendments",
+   "sponsor": "Teuscher, Jordan D.",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Building Approval Amendments",
+   "sponsor": "Ward, Raymond P.",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New Home Impact Fee Amendments",
+   "sponsor": "Ward, Raymond P.",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Judicial Conduct Commission Amendments",
+   "sponsor": "Weiler, Todd",
+   "topic": "Judges & courts",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Impact Fee Audit Recommendations",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "Bill Abandoned per Sponsor",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Water Related Advisory Councils Amendments",
+   "sponsor": "Owens, Doug",
+   "topic": "Water, energy & utilities",
+   "number": "HB0033",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0033.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Owens, Doug",
+   "actions": [
+    {
+     "date": "2026-12-04 13:39:12.647",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 13:39:12.647",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 13:39:14.107",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0033",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 13:39:14.107",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0033",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Judicial Performance Evaluation Commission Modifications",
+   "sponsor": "Weiler, Todd",
+   "topic": "Judges & courts",
+   "number": "SB0025",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0025.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Weiler, Todd",
+   "actions": [
+    {
+     "date": "2026-12-04 15:33:40.277",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:33:40.293",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:33:44.457",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0025",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:33:44.457",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0025",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Ballot Measure Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives",
+   "number": "HB0045",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0045.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shepherd, Lisa",
+   "actions": [
+    {
+     "date": "2026-12-07 16:15:52.913",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:15:52.917",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:15:54.147",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0045",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:15:54.147",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0045",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Election Deadlines Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives",
+   "number": "HB0044",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0044.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shepherd, Lisa",
+   "actions": [
+    {
+     "date": "2026-12-07 15:27:27.090",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:27:27.093",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:27:33.097",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0044",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:27:33.097",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0044",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Judiciary Amendments",
+   "sponsor": "Brammer, Brady",
+   "topic": "Judges & courts",
+   "number": "SB0024",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0024.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Brammer, Brady",
+   "actions": [
+    {
+     "date": "2026-12-04 15:29:51.597",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:29:51.600",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:29:55.400",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0024",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:29:55.400",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0024",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Large Data Center Amendments",
+   "sponsor": "",
+   "topic": "MIDA / economic development / data centers",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Law Enforcement Technology Amendments",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "Records, transparency & surveillance",
+   "number": "SB0034",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0034.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Musselman, Calvin R.",
+   "actions": [
+    {
+     "date": "2026-12-07 14:16:25.823",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 14:16:25.823",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 14:16:28.320",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0034",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 14:16:28.320",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0034",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Municipal Annexation Modifications",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "Local government",
+   "number": "SB0032",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0032.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Musselman, Calvin R.",
+   "actions": [
+    {
+     "date": "2026-12-07 12:13:24.920",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:13:24.923",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:13:26.710",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0032",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:13:26.710",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0032",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Municipal Incorporation Revisions",
+   "sponsor": "Wilcox, Ryan D.",
+   "topic": "Local government",
+   "number": "HB0036",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0036.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Wilcox, Ryan D.",
+   "actions": [
+    {
+     "date": "2026-12-04 15:20:58.820",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:20:58.823",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:21:00.273",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0036",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:21:00.273",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0036",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Open and Public Meeting Modifications",
+   "sponsor": "Weiler, Todd",
+   "topic": "Local government",
+   "number": "SB0031",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0031.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Weiler, Todd",
+   "actions": [
+    {
+     "date": "2026-12-07 12:07:57.667",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:07:57.667",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:08:03.110",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0031",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 12:08:03.110",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0031",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Property Tax Levy Modifications",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "SB0033",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0033.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Harper, Wayne A.",
+   "actions": [
+    {
+     "date": "2026-12-07 13:08:54.777",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:08:54.780",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:08:57.953",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0033",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:08:57.953",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0033",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Public Lands Planning Amendments",
+   "sponsor": "Stratton, Keven J.",
+   "topic": "Land use, housing & development",
+   "number": "SB0037",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0037.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Stratton, Keven J.",
+   "actions": [
+    {
+     "date": "2026-12-07 16:35:12.823",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:35:12.827",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:35:15.323",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0037",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 16:35:15.323",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0037",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Tax Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "SB0022",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0022.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Fillmore, Lincoln",
+   "actions": [
+    {
+     "date": "2026-12-04 14:28:55.490",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 14:28:55.493",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 14:28:57.870",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0022",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 14:28:57.870",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0022",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Tax Notice Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "SB0023",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0023.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Fillmore, Lincoln",
+   "actions": [
+    {
+     "date": "2026-12-04 15:17:12.637",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:17:12.640",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:17:17.510",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0023",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:17:17.510",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0023",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Voter Registration Records Amendments",
+   "sponsor": "Cutler, Paul A.",
+   "topic": "Elections & initiatives",
+   "number": "HB0043",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0043.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Cutler, Paul A.",
+   "actions": [
+    {
+     "date": "2026-12-07 15:15:05.253",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:15:05.257",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:15:07.007",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0043",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 15:15:07.007",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0043",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Infrastructure Financing Districts Amendments",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "PID/tax increment – special districts",
+   "number": "SB0029",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/SB0029.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Sen. Musselman, Calvin R.",
+   "actions": [
+    {
+     "date": "2026-12-07 11:29:34.433",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 11:29:34.437",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 11:29:35.737",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for SB0029",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 11:29:35.737",
+     "action": "LFA/ bill sent to agencies for fiscal input for SB0029",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Municipal Incorporation Modifications",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Local government – incorporation",
+   "number": "HB0037",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/4/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0037.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shipp, Rex P.",
+   "actions": [
+    {
+     "date": "2026-12-04 15:56:00.997",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:56:00.997",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:56:03.100",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0037",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-04 15:56:03.100",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0037",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  },
+  {
+   "title": "Tax Reductions",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Duty of Care for Landscape Scale Lands",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development",
+   "number": "",
+   "status": "In Process",
+   "floorSponsor": "",
+   "lastAction": "",
+   "lastActionDate": "",
+   "hearings": [],
+   "link": "",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Water Rights Transparency Amendments",
+   "sponsor": "Shallenberger, David",
+   "topic": "Water, energy & utilities",
+   "number": "HB0038",
+   "status": "Numbered Bill Publicly Distributed",
+   "floorSponsor": "",
+   "lastAction": "Numbered Bill Publicly Distributed",
+   "lastActionDate": "12/7/2026",
+   "hearings": [],
+   "link": "https://le.utah.gov/~2027/bills/static/HB0038.html",
+   "changes": [
+    {
+     "at": "2026-12-14T00:11:23.559Z",
+     "what": [
+      "now watched"
+     ]
+    }
+   ],
+   "primeSponsor": "Rep. Shallenberger, David",
+   "actions": [
+    {
+     "date": "2026-12-07 13:04:56.207",
+     "action": "Bill Numbered but not Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:04:56.207",
+     "action": "Numbered Bill Publicly Distributed",
+     "owner": "Legislative Research and General Counsel",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:04:57.903",
+     "action": "LFA/ bill assigned to staff for fiscal analysis for HB0038",
+     "owner": "Legislative Fiscal Analyst",
+     "vote": ""
+    },
+    {
+     "date": "2026-12-07 13:04:57.903",
+     "action": "LFA/ bill sent to agencies for fiscal input for HB0038",
+     "owner": "Legislative Fiscal Agency",
+     "vote": ""
+    }
+   ]
+  }
+ ]
+}

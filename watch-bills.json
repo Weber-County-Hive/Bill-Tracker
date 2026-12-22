@@ -1,0 +1,420 @@
+{
+ "note": "2027 bills the Hive watches (rows with a Hive topic on the Hive Organizer '2027 Bill Requests' tab, copied 12/21/26). Matched to the Legislature's list by short title and sponsor. Add a row here to watch it.",
+ "bills": [
+  {
+   "title": "Water Rights Restricted Account Amendments",
+   "sponsor": "Albrecht, Carl R.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Water Quality Testing in Schools and Child Care Centers",
+   "sponsor": "Arthur, John",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Security Camera Amendments",
+   "sponsor": "Fiefia, Doug",
+   "topic": "Records, transparency & surveillance"
+  },
+  {
+   "title": "Military Installation Development Authority Amendments",
+   "sponsor": "Brammer, Brady",
+   "topic": "MIDA / economic development / data centers"
+  },
+  {
+   "title": "Prayer in Government Meetings",
+   "sponsor": "Brammer, Brady",
+   "topic": "Local government"
+  },
+  {
+   "title": "Statewide Water Storage",
+   "sponsor": "Brooks, Walt",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Data Center Water and Energy Use",
+   "sponsor": "Buss, Emily",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Water Infrastructure Funding Amendments",
+   "sponsor": "Buss, Emily",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Colorado River Authority Membership Amendments",
+   "sponsor": "Chew, Scott H.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Division of Wildlife Resources Land Use Amendments",
+   "sponsor": "Chew, Scott H.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Data Center Siting and Incentive Amendments",
+   "sponsor": "Cutler, Paul A.",
+   "topic": "MIDA / economic development / data centers"
+  },
+  {
+   "title": "Election Modifications",
+   "sponsor": "Dunnigan, James A.",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Land Use Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Land Use Modifications",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Local Option Sales Tax Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Local Reserves Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Moderate Income Housing Plan Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Property Tax Relief Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Public Infrastructure District Transparency Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Energy Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Government Records Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Records, transparency & surveillance"
+  },
+  {
+   "title": "Homeowners Association Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Housing Incentive Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Multicounty Appraisal Trust Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Property Tax Payment Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Road Jurisdiction Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "Local government"
+  },
+  {
+   "title": "Special District Property Tax Levy Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Truth in Taxation Amendments",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Condominium Association Amendments",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Public Lands Amendments",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Water Conservation Modifications",
+   "sponsor": "Strong, Mark A.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Energy Procurement Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Portable Solar Device Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Wastewater Treatment Security Amendments",
+   "sponsor": "Jack, Colin W.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Power Bill Amendments",
+   "sponsor": "Matthews, Ashlee",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Economic Mobility Initiative",
+   "sponsor": "McKell, Michael K.",
+   "topic": "MIDA / economic development / data centers"
+  },
+  {
+   "title": "Uniform Unlawful Restrictions in Land Records",
+   "sponsor": "McKell, Michael K.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Nuclear Energy Consortium Sunset Repeal",
+   "sponsor": "Owens, Derrin R.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Transfer of Water Interests",
+   "sponsor": "Owens, Doug",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Banning Foreign Funding in Ballot Propositions and Elections",
+   "sponsor": "Pierucci, Candice B.",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Municipal Service District Amendments",
+   "sponsor": "Plumb, Jen",
+   "topic": "Local government"
+  },
+  {
+   "title": "Surveillance Camera Amendments",
+   "sponsor": "Riebe, Kathleen A.",
+   "topic": "Records, transparency & surveillance"
+  },
+  {
+   "title": "Tax Increment Amendments",
+   "sponsor": "Riebe, Kathleen A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Residential Construction Claim Amendments",
+   "sponsor": "Sandall, Scott D.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Proposal to Amend Utah Constitution - Secretary of State",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Secretary of State Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Groundwater Management Amendments",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Land Conservation Board Amendments",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Military Installation Development Authority Limitations",
+   "sponsor": "Snider, Casey",
+   "topic": "MIDA / economic development / data centers"
+  },
+  {
+   "title": "Solar Tax Amendments",
+   "sponsor": "Snider, Casey",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Amendments to Procedure to Fill A Legislative Vacancy",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Candidate Nomination Procedures Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Initiative and Referenda Signature Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Primary Election Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Public Meetings Amendments",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Local government"
+  },
+  {
+   "title": "Special Service District Removal",
+   "sponsor": "Stoddard, Andrew",
+   "topic": "Local government"
+  },
+  {
+   "title": "Write-in Voting Amendments",
+   "sponsor": "Strong, Mark A.",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "County Formation Amendments",
+   "sponsor": "Teuscher, Jordan D.",
+   "topic": "Local government"
+  },
+  {
+   "title": "Short Term Rental Amendments",
+   "sponsor": "Teuscher, Jordan D.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Building Approval Amendments",
+   "sponsor": "Ward, Raymond P.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "New Home Impact Fee Amendments",
+   "sponsor": "Ward, Raymond P.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Judicial Conduct Commission Amendments",
+   "sponsor": "Weiler, Todd",
+   "topic": "Judges & courts"
+  },
+  {
+   "title": "Impact Fee Audit Recommendations",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Water Related Advisory Councils Amendments",
+   "sponsor": "Owens, Doug",
+   "topic": "Water, energy & utilities"
+  },
+  {
+   "title": "Judicial Performance Evaluation Commission Modifications",
+   "sponsor": "Weiler, Todd",
+   "topic": "Judges & courts"
+  },
+  {
+   "title": "Ballot Measure Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Election Deadlines Amendments",
+   "sponsor": "Shepherd, Lisa",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Judiciary Amendments",
+   "sponsor": "Brammer, Brady",
+   "topic": "Judges & courts"
+  },
+  {
+   "title": "Large Data Center Amendments",
+   "sponsor": "",
+   "topic": "MIDA / economic development / data centers"
+  },
+  {
+   "title": "Law Enforcement Technology Amendments",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "Records, transparency & surveillance"
+  },
+  {
+   "title": "Municipal Annexation Modifications",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "Local government"
+  },
+  {
+   "title": "Municipal Incorporation Revisions",
+   "sponsor": "Wilcox, Ryan D.",
+   "topic": "Local government"
+  },
+  {
+   "title": "Open and Public Meeting Modifications",
+   "sponsor": "Weiler, Todd",
+   "topic": "Local government"
+  },
+  {
+   "title": "Property Tax Levy Modifications",
+   "sponsor": "Harper, Wayne A.",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Public Lands Planning Amendments",
+   "sponsor": "Stratton, Keven J.",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Tax Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Tax Notice Amendments",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Voter Registration Records Amendments",
+   "sponsor": "Cutler, Paul A.",
+   "topic": "Elections & initiatives"
+  },
+  {
+   "title": "Infrastructure Financing Districts Amendments",
+   "sponsor": "Musselman, Calvin R.",
+   "topic": "PID/tax increment \u2013 special districts"
+  },
+  {
+   "title": "Municipal Incorporation Modifications",
+   "sponsor": "Shipp, Rex P.",
+   "topic": "Local government \u2013 incorporation"
+  },
+  {
+   "title": "Tax Reductions",
+   "sponsor": "Fillmore, Lincoln",
+   "topic": "PIDs, tax increment & property tax"
+  },
+  {
+   "title": "Duty of Care for Landscape Scale Lands",
+   "sponsor": "Ivory, Ken",
+   "topic": "Land use, housing & development"
+  },
+  {
+   "title": "Water Rights Transparency Amendments",
+   "sponsor": "Shallenberger, David",
+   "topic": "Water, energy & utilities"
+  }
+ ]
+}

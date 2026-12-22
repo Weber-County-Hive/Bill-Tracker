@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 Bill Watch — The Legislative Docket</title>
+<meta name="description" content="The 2027 Utah bills the Hive watches, checked every hour: new numbers, status changes, committee hearings and votes, straight from le.utah.gov.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+.rate-box .rb-lead{font-size:20px}.rb-row{display:grid;grid-template-columns:minmax(170px,230px) 1fr;gap:14px;align-items:start;margin:12px 0;padding:14px 16px;border-radius:6px;background:#fff;border:1px solid var(--rule);border-left:8px solid var(--blue)}.rb-row b{font-size:22px}.rb-row span{font-size:20px;line-height:1.5}.rb-watch{border-left-color:#B3261E}.rb-watch b{color:#B3261E}.rb-eye{border-left-color:#C77700}.rb-eye b{color:#8A4B00}.rb-low{border-left-color:#2E6B3A}.rb-low b{color:#2E6B3A}@media(max-width:600px){.rb-row{grid-template-columns:1fr;gap:4px}}
+
+:root{--bg:#FFFFFF;--panel:#F4F7FB;--navy:#14213D;--ink:#14213D;--ink-soft:#3F4A61;--muted:#5E6880;--blue:#1F5FAD;--blue-light:#DCE8F7;--rule:#D5DCE8;--flag:#8A4B00;--flag-bg:#FFF4E2;--watch-bg:#E8F0FB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:19px;line-height:1.6}
+a{color:var(--blue)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+header.band{background:var(--navy);color:#fff;padding:28px 0 30px}
+.crumb{font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.04em;margin-bottom:14px}
+.crumb a{color:#BFD4F2}
+.eyebrow{font-family:"IBM Plex Mono",monospace;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#BFD4F2}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 10px}
+.dek{font-size:20px;max-width:760px;margin:0;color:#E6EEF9}
+h2{font-size:28px;margin:44px 0 10px;border-bottom:2px solid var(--rule);padding-bottom:6px}
+.notice{background:var(--flag-bg);border-left:6px solid var(--flag);padding:16px 20px;margin:26px 0;border-radius:4px}
+.notice b{color:var(--flag)}
+.plain{background:var(--panel);border:1px solid var(--rule);padding:18px 22px;border-radius:6px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:18px 0}
+.tile{border:1px solid var(--rule);border-radius:6px;padding:16px 18px;background:#fff}
+.tile .k{font-family:"IBM Plex Mono",monospace;font-size:14px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tile .v{font-size:32px;font-weight:700;line-height:1.2;margin:4px 0}
+.tile .s{font-size:16px;color:var(--ink-soft)}
+.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;background:var(--panel);border:1px solid var(--rule);padding:14px;border-radius:6px}
+.filters label{display:flex;flex-direction:column;font-size:15px;font-family:"IBM Plex Mono",monospace;color:var(--ink-soft);gap:4px}
+select,input[type=search]{font:inherit;font-size:17px;padding:8px 10px;border:1px solid #9AA6BC;border-radius:4px;background:#fff;color:var(--ink);min-width:180px;max-width:100%}
+.filters label{max-width:100%}
+.more{margin:8px 0 0}
+button{font:inherit;font-size:16px;padding:9px 14px;border:1px solid var(--blue);background:#fff;color:var(--blue);border-radius:4px;cursor:pointer}
+button:hover{background:var(--blue-light)}
+.active-sum{font-size:18px;margin:14px 0 0}
+.chart{margin:12px 0}
+.bar-row{display:grid;grid-template-columns:minmax(150px,230px) 1fr;gap:12px;align-items:center;padding:3px 0;cursor:pointer}
+.bar-row:hover .bar{background:#174A87}
+.bar-row .lab{font-size:17px;text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.track{position:relative;height:26px}
+.bar{height:26px;background:var(--blue);border-radius:0 4px 4px 0;min-width:2px}
+.bar-val{position:absolute;top:0;font-size:16px;font-family:"IBM Plex Mono",monospace;line-height:26px;padding-left:8px;white-space:nowrap}
+.tip{position:fixed;pointer-events:none;background:#fff;border:1px solid var(--rule);box-shadow:0 4px 14px rgba(20,33,61,.18);padding:10px 12px;border-radius:6px;font-size:16px;max-width:320px;display:none;z-index:20}
+.tip b{display:block;margin-bottom:2px}
+table{width:100%;border-collapse:collapse;font-size:17px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--rule);vertical-align:top;text-align:left}
+th{font-family:"IBM Plex Mono",monospace;font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-soft);cursor:pointer;position:sticky;top:0;background:#fff}
+td.num,th.num{text-align:right;font-family:"IBM Plex Mono",monospace;white-space:nowrap}
+.neg{color:#9B1C1C}
+.tag{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:13px;padding:1px 7px;border-radius:3px;margin:4px 4px 0 0}
+.tag.w{background:var(--watch-bg);color:var(--blue);border:1px solid #A8C3E8}
+.tag.f{background:#E6F3E4;color:#2F6B2B;border:1px solid #9CCB95}
+.tag.o{background:var(--flag-bg);color:var(--flag);border:1px solid #E3C08C}
+.note{font-size:15px;color:var(--ink-soft);margin-top:4px}
+.tablewrap{overflow-x:auto}
+.fund{font-family:"IBM Plex Mono",monospace;font-size:15px}
+ol.q li{margin-bottom:10px}
+details{border:1px solid var(--rule);border-radius:6px;padding:12px 16px;margin:20px 0}
+summary{font-weight:700;cursor:pointer;font-size:20px}
+footer{margin:50px 0 30px;font-size:16px;color:var(--muted);border-top:1px solid var(--rule);padding-top:16px}
+@media (max-width:640px){select,input[type=search]{min-width:0;width:100%}.filters label{width:100%}body{font-size:18px}.bar-row{grid-template-columns:120px 1fr}.bar-row .lab{font-size:15px}td,th{padding:8px 5px}.hide-sm{display:none}}
+</style>
+<link rel="icon" type="image/png" href="hive-bee.png">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<style>
+.hb-bar{background:#0d0b0a;border-bottom:1px solid #3a2f1c;padding:10px 20px;}
+.hb-bar a{display:flex;align-items:center;gap:12px;max-width:1100px;margin:0 auto;text-decoration:none;}
+.hb-bar img{width:52px;height:52px;border-radius:4px;display:block;flex:none;}
+.hb-name{font-family:'Cinzel','Trajan Pro',Georgia,serif;color:#d4af37;font-size:16px;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;display:block;}
+.hb-sub{font-family:Georgia,serif;font-style:italic;color:#b8956a;font-size:12.5px;letter-spacing:.02em;display:block;margin-top:2px;}
+.hb-foot{background:#0d0b0a;color:#b8956a;text-align:center;padding:26px 20px 30px;font-family:Georgia,serif;}
+.hb-foot img{width:52px;height:52px;display:block;margin:0 auto 10px;}
+.hb-foot .hb-name{font-size:14px;}
+.hb-foot .hb-tag{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a7650;margin-top:8px;display:block;}
+@media(max-width:600px){.hb-bar{padding:8px 16px}.hb-bar img{width:38px;height:38px}.hb-name{font-size:13px}.hb-sub{font-size:11.5px}}
+</style>
+<style id="hv-connect-css">.hv-connect{max-width:1000px;margin:34px auto 26px;padding:22px 22px 14px;background:#f7f9fc;color:#12304a;border:1px solid #cfd9e6;border-top:5px solid #12304a;border-radius:10px;font-family:Georgia,"Times New Roman",serif;box-sizing:border-box}.hv-connect h2{margin:0 0 4px;font-size:26px;color:#12304a;font-family:inherit}.hv-connect .hvc-sub{margin:0 0 14px;font-size:16px;color:#3c5268}.hvc-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:700px){.hvc-grid{grid-template-columns:1fr}}.hvc-grid>div{background:#fff;border:1px solid #dbe3ee;border-radius:8px;padding:12px 14px}.hv-connect h3{margin:0 0 8px;font-size:18px;color:#12304a;font-family:inherit}.hv-connect ul{margin:0;padding-left:18px}.hv-connect li{margin:0 0 8px;font-size:16.5px;line-height:1.45;color:#1d2b38}.hv-connect a{color:#1b5fa8;text-decoration:underline;overflow-wrap:anywhere}.hv-connect .hvc-none{color:#5b6b7a;font-style:italic;font-size:16px}.hv-connect .hvc-note{margin:14px 0 4px;font-size:14.5px;color:#4a5d70}@media(max-width:600px){.hv-connect{margin:26px 12px;padding:16px 14px 10px}}</style><style>
+.chip{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:14px;padding:6px 12px;border:1px solid #A8C3E8;border-radius:16px;margin:4px 6px 4px 0;background:var(--watch-bg);color:var(--blue);cursor:pointer}
+.chip.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.dates{font-family:"IBM Plex Mono",monospace;font-size:14px;color:#BFD4F2;margin-top:12px}
+tr.ab td{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span></span></a></div>
+
+<header class="band"><div class="wrap">
+<div class="crumb"><a href="index.html">The Legislative Docket</a> &rsaquo; <a href="weber-hive-2027-bill-files.html">2027 Bill Files</a> &rsaquo; Bill Watch</div>
+<div class="eyebrow">2027 General Session &middot; Jan. 19 &ndash; March 5, 2027</div>
+<h1>2027 Bill Watch</h1>
+<p class="dek">The bills we watch, checked every hour against the Legislature's own records: when a bill gets a number, moves, gets a hearing or a vote.</p>
+<div class="dates">Last checked <span id="upd">…</span> &middot; <span id="cnt"></span></div>
+</div></header>
+<main class="wrap">
+<style>
+.bw-h{font-size:26px;margin:26px 0 8px}
+.bw-b{border:2px solid #d5dbe3;border-left:8px solid #1f4e80;padding:14px 18px;margin:10px 0;background:#fff;font-size:18px}
+.bw-b h3{font-size:22px;margin:2px 0}
+.bw-meta{font-family:'IBM Plex Mono',monospace;font-size:14.5px;color:#4f6178;text-transform:uppercase;letter-spacing:.04em}
+.bw-tag{display:inline-block;background:#e7f0f6;color:#1f4e80;font-weight:700;font-size:15.5px;padding:2px 10px;margin:6px 6px 0 0}
+.bw-hear{background:#fff6e5;border-left:5px solid #d9a21b;padding:6px 10px;margin-top:8px;font-size:17px}
+.bw-f select,.bw-f input{font-size:18px;padding:10px 12px;border:2px solid #1f4e80;margin:4px 8px 4px 0}
+.bw-f input{width:100%;max-width:520px}
+</style>
+<section class="plain"><h2 style="margin-top:0;border:0">How this works</h2><p>Every hour this page reads the Legislature's 2027 bill list and each watched bill's record at le.utah.gov. It shows when a bill file gets a number, when its status changes, and when it's put on a committee agenda or voted on. Tap a bill to read its official page. Our write-up for each bill is on the <a href="weber-hive-2027-bill-files.html">2027 Bill Files</a> page.</p></section>
+<h2 class="bw-h">Changed this week</h2><div id="new"></div>
+<h2 class="bw-h">Every bill we watch</h2>
+<div class="bw-f"><input id="q" type="search" placeholder="Search a bill, sponsor or topic"><select id="topic"><option value="">Every topic</option></select><select id="st"><option value="">Numbered or not</option><option value="n">Has a number</option><option value="h">Has a hearing</option><option value="x">Not numbered yet</option></select></div>
+<div id="all"></div>
+</main>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const num=n=>n?n.replace(/^([HS])B0*(\d+)$/,"$1.B. $2").replace(/^([HS])JR0*(\d+)$/,"$1.J.R. $2").replace(/^([HS])CR0*(\d+)$/,"$1.C.R. $2"):"";
+const d=s=>{if(!s)return"";const t=new Date(String(s).replace(" ","T"));return isNaN(t)?s:t.toLocaleString("en-US",{weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};
+const card=(b,what)=>'<div class="bw-b"><div class="bw-meta">'+esc(b.topic)+' &middot; '+esc(b.sponsor)+'</div><h3>'+(b.link?'<a href="'+esc(b.link)+'" target="_blank" rel="noopener">':'')+(b.number?esc(num(b.number))+': ':'')+esc(b.title)+(b.link?'</a>':'')+'</h3><div>'+esc(b.status)+(b.lastAction?' &middot; <b>Latest:</b> '+esc(b.lastAction)+(b.lastActionDate?' ('+esc(b.lastActionDate)+')':''):'')+'</div>'+(what?'<div>'+what.map(w=>'<span class="bw-tag">'+esc(w)+'</span>').join("")+'</div>':'')+(b.hearings||[]).map(h=>'<div class="bw-hear">🗓 <b>'+esc(d(h.date))+'</b> &middot; '+esc(h.committee)+(h.place?' &middot; '+esc(h.place):'')+(h.agenda?' &middot; <a href="'+esc(h.agenda)+'" target="_blank" rel="noopener">Agenda</a>':'')+(h.minutes?' &middot; <a href="'+esc(h.minutes)+'" target="_blank" rel="noopener">Minutes</a>':'')+'</div>').join("")+'</div>';
+let ALL=[];
+function draw(){const q=$("#q").value.toLowerCase(),t=$("#topic").value,st=$("#st").value;
+ let L=ALL.filter(b=>(!t||b.topic===t)&&(!q||(b.title+" "+b.sponsor+" "+b.topic+" "+b.number).toLowerCase().includes(q))&&(!st||(st==="n"&&b.number)||(st==="h"&&(b.hearings||[]).length)||(st==="x"&&!b.number)));
+ L.sort((a,b)=>(b.number?1:0)-(a.number?1:0)||a.topic.localeCompare(b.topic)||a.title.localeCompare(b.title));
+ $("#all").innerHTML=L.map(b=>card(b)).join("")||'<p>No bills match.</p>';}
+function start(all,nw){ALL=all.bills||[];$("#upd").textContent=new Date(all.updated).toLocaleString("en-US",{timeZone:"America/Denver",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+ $("#cnt").textContent=ALL.length+" bills watched, "+ALL.filter(b=>b.number).length+" with numbers ("+(all.counts?all.counts.numbered:"")+" numbered 2027 bills in all)";
+ $("#new").innerHTML=(nw.bills||[]).length?nw.bills.map(b=>card(b,b.what)).join(""):'<p style="font-size:19px">No changes to watched bills in the last 7 days.</p>';
+ $("#topic").innerHTML='<option value="">Every topic</option>'+[...new Set(ALL.map(b=>b.topic))].sort().map(x=>'<option>'+esc(x)+'</option>').join("");
+ ["q","topic","st"].forEach(id=>$("#"+id).addEventListener(id==="q"?"input":"change",draw));draw();}
+if(window.BW_ALL){start(window.BW_ALL,window.BW_NEW);return;}
+Promise.all([fetch("bills-watch.json?t="+Date.now()).then(r=>r.json()),fetch("bills-new.json?t="+Date.now()).then(r=>r.json())]).then(([a,n])=>start(a,n)).catch(()=>{$("#all").innerHTML="<p>The list could not load. Try again in a minute.</p>"});
+})();
+</script>
+<footer class="wrap">The Weber County Hive &middot; We report public records. You decide.</footer>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent · Accountability · Journalism</span></div>
+
+
+<script data-goatcounter="https://weberhive.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
