@@ -1,0 +1,30 @@
+name: 2027 bill watch (every hour)
+# Reads the Legislature's 2027 bill list and the record of each bill in watch-bills.json, and saves what changed.
+# Reads public pages only; never posts or sends anything.
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: bills-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node watch-bills.mjs
+      - name: Save changes
+        run: |
+          git config user.name "hive-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add bills-watch.json bills-new.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git commit -m "2027 bill watch: watched bills changed"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
