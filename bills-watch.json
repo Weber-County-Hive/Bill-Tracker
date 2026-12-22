@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T00:12:21.180Z",
+ "updated": "2026-12-22T21:00:53.074Z",
  "session": "2027GS",
  "counts": {
-  "numbered": 1353,
-  "files": 1569
+  "numbered": 1374,
+  "files": 1589
  },
  "errors": [],
  "bills": [
@@ -573,7 +573,7 @@
    "topic": "Land use, housing & development",
    "number": "SB0040",
    "status": "Numbered Bill Publicly Distributed",
-   "floorSponsor": "",
+   "floorSponsor": "Rep. Roberts, Calvin",
    "lastAction": "Numbered Bill Publicly Distributed",
    "lastActionDate": "12/8/2026",
    "hearings": [],
@@ -2190,7 +2190,7 @@
    "topic": "PIDs, tax increment & property tax",
    "number": "SB0033",
    "status": "Numbered Bill Publicly Distributed",
-   "floorSponsor": "",
+   "floorSponsor": "Rep. Maloy, A. Cory",
    "lastAction": "Numbered Bill Publicly Distributed",
    "lastActionDate": "12/7/2026",
    "hearings": [],
