@@ -142,7 +142,7 @@ const BILLS = [
     bill: "H.B. 60 (2026)",
     year: "2026",
     title: "Bait-and-Switch: Narrowing Who Can Object to a Water Application",
-    summary: "Narrowed the \"public welfare\" standard a state engineer can use to deny a water application from a broad standard (recreation, stream environment, general welfare) to only quantity/quality/availability — cutting the exact ground the Utah Rivers Council had used to protest. The sitting Great Salt Lake Commissioner, Brian Steed, testified in favor.",
+    summary: "Changed what a state engineer can weigh as \"public welfare.\" Recreation and the stream environment are no longer named. What counts now is the effect on beneficial use, quantity, quality or availability of water, and factors a statute names. The Utah Rivers Council had cited the deleted part in a 2023 protest. The sitting Great Salt Lake Commissioner, Brian Steed, testified in favor.",
     tags: ["Water Rights", "Great Salt Lake", "Bait-and-Switch"],
     status: "law",
     voteLine: "House Cmte 7–2–5 · House 54–17–4 · Senate Cmte 5–1–1 · Senate 2nd 15–7–7 · Senate 3rd 18–7–4",
@@ -510,16 +510,16 @@ const BILLS = [
   },
 {
     caseNumber: "CASE 2023-491-BSW",
-    grade: "F",
+    grade: "C",
     bill: "H.B. 491 (2023)",
     year: "2023",
-    title: "Bait-and-Switch: The Great Salt Lake Bill That Helped Its Own Sponsor",
-    summary: "Created the Great Salt Lake Commissioner position and a new GRAMA exemption for the Commissioner's water-related records — added in the Senate substitute Sen. Scott Sandall personally moved, alongside a $40M-to-$10M cut to the bill's own appropriation. The exemption took effect 56 days before sponsor Rep. Mike Schultz's own company filed the water-right applications it would go on to shield.",
+    title: "The Great Salt Lake Commissioner Bill, Version by Version",
+    summary: "Created the Great Salt Lake Commissioner and a records exemption for some records about claims to the lake's water, which was in the bill from the start. One-time money went from $40 million to $10 million in the House 1st Substitute. Corrected Dec. 26, 2026: we had said both changes were added in the Senate.",
     tags: ["Great Salt Lake", "Water Rights", "GRAMA Exemption", "Bait-and-Switch"],
     status: "law",
     voteLine: "House Cmte 12–0–2 · Senate Cmte 5–0–3 · Signed Mar 14, 2023",
     link: "weber-hive-hb491.html",
-    lastUpdated: "Sep 17, 2026"
+    lastUpdated: "Dec 26, 2026"
   },
 {
     caseNumber: "CASE 2026-492",
