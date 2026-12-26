@@ -390,7 +390,7 @@ const BILLS = [
     bill: "S.B. 258 (2024) + H.B. 510",
     year: "2026",
     title: "One Vote, Four Checks — Preliminary Municipality Reform",
-    summary: "A 2024 law lets a handful of landowners create a new town with no county say-so. A 2026 reform bill to fix that failed by one vote — four of the no votes went to senators who'd taken checks from a homebuilder using the law right now.",
+    summary: "A 2024 law lets a handful of landowners create a new town with no county say-so. A 2026 reform bill to fix that failed by one vote. Four of the 12 no votes came from senators who reported contributions from Ivory Homes, which sponsored one of the four 2026 applications.",
     tags: ["Local Government", "Campaign Finance", "Wasatch/Summit Counties"],
     status: "failed",
     voteLine: "H.B. 510: House 68–0 · Senate 14–12–3 (failed)",
