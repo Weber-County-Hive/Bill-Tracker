@@ -371,5 +371,6 @@ document.querySelectorAll('.hv [data-sort]').forEach(function(g){var t=g.querySe
 var v=document.getElementById('hvVotes');if(v){var D=JSON.parse(document.getElementById('hvVoteData').textContent),o=document.getElementById('hvVoteOut');v.addEventListener('input',function(){var q=v.value.trim().toLowerCase();if(q.length<2){o.innerHTML='Type at least two letters of a last name.';return}var r=D.filter(function(x){return x[0].toLowerCase().indexOf(q)===0});o.innerHTML=r.length?r.slice(0,12).map(function(x){return '<div><b>'+x[0]+'</b> ('+x[1]+'): '+x[2]+'</div>'}).join(''):'No one by that last name in these two roll calls.'})}
 })();
 </script>
+<script src="bt-shelf.js?v=1" defer></script>
 </body>
 </html>
