@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-29T09:58:04.841Z",
+ "updated": "2026-12-29T18:16:24.720Z",
  "note": "Watched 2027 bills that changed in the last 7 days. Newest first.",
  "counts": {
-  "numbered": 1444,
-  "files": 1661
+  "numbered": 1454,
+  "files": 1671
  },
  "errors": [],
- "bills": []
+ "bills": [
+  {
+   "number": "",
+   "title": "County Formation Amendments",
+   "sponsor": "Teuscher, Jordan D.",
+   "topic": "Local government",
+   "link": "",
+   "status": "Not on the Legislature's list",
+   "lastAction": "",
+   "hearings": [],
+   "what": [
+    "status: Not on the Legislature's list"
+   ],
+   "at": "2026-12-29T18:16:24.720Z"
+  }
+ ]
 }

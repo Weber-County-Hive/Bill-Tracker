@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T09:58:04.841Z",
+ "updated": "2026-12-29T18:16:24.720Z",
  "session": "2027GS",
  "counts": {
-  "numbered": 1444,
-  "files": 1661
+  "numbered": 1454,
+  "files": 1671
  },
  "errors": [],
  "bills": [
@@ -1626,13 +1626,19 @@
    "sponsor": "Teuscher, Jordan D.",
    "topic": "Local government",
    "number": "",
-   "status": "In Process",
+   "status": "Not on the Legislature's list",
    "floorSponsor": "",
    "lastAction": "",
    "lastActionDate": "",
    "hearings": [],
    "link": "",
    "changes": [
+    {
+     "at": "2026-12-29T18:16:24.720Z",
+     "what": [
+      "status: Not on the Legislature's list"
+     ]
+    },
     {
      "at": "2026-12-14T00:11:23.559Z",
      "what": [
