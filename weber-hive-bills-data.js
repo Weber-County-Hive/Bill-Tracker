@@ -332,7 +332,7 @@ const BILLS = [
     summary: "Utah's foundational PID law — the tool nearly every financing-district story in this project traces back to. Creates a new form of local government that can issue its own bonds and set its own budget, with minimal ongoing public visibility once it's formed.",
     tags: ["PID", "Public Infrastructure Districts", "Foundational Statute"],
     status: "law",
-    voteLine: "Chief Sponsor Sen. Dan McCay · House Sponsor Rep. James Dunnigan · Signed May 14, 2019",
+    voteLine: "Primary Sponsor Sen. Dan McCay · House Sponsor Rep. James Dunnigan · Signed May 14, 2019",
     link: "weber-hive-sb228.html"
   },
 {
